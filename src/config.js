@@ -3,8 +3,6 @@ import proposeAudio from './assets/audio/Taylor_Swift_Paper_Rings_English_Song_R
 import chocolateAudio from './assets/audio/butter_bts.mp3';
 import teddyAudio from './assets/audio/until_i_found_you.mp3';
 import promiseAudio from './assets/audio/golden_hour.mp3';
-import hugAudio from './assets/audio/with-you-ap-dhillon-jMgxZ-besttone.mp3';
-import kissAudio from './assets/audio/Arz Kiya Hai - Anuv Jain _ Lost Stories _ Hindi.mp3';
 import valentineAudio from './assets/audio/a_thousand_years.mp3';
 
 const config = {
@@ -24,8 +22,6 @@ const config = {
         chocolate: chocolateAudio,
         teddy: teddyAudio,
         promise: promiseAudio,
-        hug: hugAudio,
-        kiss: kissAudio,
         valentine: valentineAudio,
     },
 
