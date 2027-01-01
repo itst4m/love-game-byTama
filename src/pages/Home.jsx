@@ -32,7 +32,7 @@ const Home = () => {
             CHRONICLES OF {config.person.name.toUpperCase()}
         </h1>
         <div className="inline-block bg-[#26233a] border-2 border-[#e0def4] px-4 py-2 text-xs md:text-sm text-[#908caa]">
-             LEVEL: VALENTINE'S WEEK
+             LEVEL: BOSS (RULER OF MY HEART)
         </div>
       </header>
 
